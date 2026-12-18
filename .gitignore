@@ -1,0 +1,20 @@
+# Builds and release binaries
+.gradle/
+build/
+*.apk
+*.aab
+*.hprof
+downloads/
+
+# Never committed
+launcher/local.properties
+launcher/app/src/full/
+
+# Noise and archive
+.idea/
+*.iml
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+bin/

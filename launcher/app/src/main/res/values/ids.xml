@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="livetvGrid" type="id" />
+    <item name="backIcon" type="id" />
+    <item name="settingsLabel" type="id" />
+    <item name="livetvBack" type="id" />
+    <item name="langBn" type="id" />
+</resources>

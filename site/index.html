@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PureTV: a clean home screen for Android TV</title>
+<meta name="description" content="PureTV is a clean Android TV launcher with a featured show backdrop in the Indian languages you pick, ratings from your own TMDB key, and Live TV with any iptv-org language and your own playlists.">
+<meta name="theme-color" content="#3139fb">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PureTV">
+<meta property="og:title" content="PureTV: a clean home screen for Android TV">
+<meta property="og:description" content="A lightweight launcher that stays out of the way: a show still for a wallpaper, one quiet grid of apps, and Live TV a tap away.">
+<meta property="og:image" content="/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The PureTV home screen: a show still filling the wallpaper over a quiet app grid.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PureTV: a clean home screen for Android TV">
+<meta name="twitter:description" content="A lightweight launcher that stays out of the way: a show still for a wallpaper, one quiet grid of apps, and Live TV a tap away.">
+<meta name="twitter:image" content="/assets/og-image.jpg">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&f[]=gambarino@400&f[]=tanker@400&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='4 4 40 36.88'%3E%3Cpath fill='%23006dc8' d='M14 4H34C39.52 4 44 8.48 44 14V34C44 36.66 42.96 39.08 41.26 40.88C39.05 33.43 32.16 28 24 28C15.84 28 8.95 33.43 6.74 40.88C5.04 39.08 4 36.66 4 34V14C4 8.48 8.48 4 14 4Z'/%3E%3C/svg%3E">
+<link rel="alternate icon" href="assets/favicon.ico" sizes="any">
+<link rel="preload" as="image" href="assets/home.webp" type="image/webp">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<section class="hero" id="top">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="clouds" aria-hidden="true">
+    <span class="cloud cloud-1"></span>
+    <span class="cloud cloud-2"></span>
+    <span class="cloud cloud-3"></span>
+    <span class="cloud cloud-4"></span>
+  </div>
+  <header class="nav">
+    <div class="shell">
+      <div class="nav-row">
+        <a class="brand" href="#top" aria-label="PureTV home">
+          <svg class="brand-mark" viewBox="4 4 40 36.88" aria-hidden="true"><path fill="currentColor" fill-rule="nonzero" d="M14 4H34C39.52 4 44 8.48 44 14V34C44 36.66 42.96 39.08 41.26 40.88C39.05 33.43 32.16 28 24 28C15.84 28 8.95 33.43 6.74 40.88C5.04 39.08 4 36.66 4 34V14C4 8.48 8.48 4 14 4Z"/></svg>
+          <span>PureTV</span>
+        </a>
+        <nav class="nav-links" aria-label="Sections">
+          <a href="#tour">Home screen</a>
+          <a href="#live">Live TV</a>
+          <a href="#setup">Setup</a>
+        </nav>
+        <a class="nav-link" href="https://github.com/isamyadeep/puretv" target="_blank" rel="noreferrer">GitHub</a>
+        <a class="btn btn-white btn-small" href="https://github.com/isamyadeep/puretv/releases/latest" target="_blank" rel="noreferrer">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell hero-inner">
+    <h1>Your TV,<br>without the noise.</h1>
+    <p class="hero-sub">A lightweight launcher that stays out of the way: a show still for a wallpaper, one quiet grid of apps, and Live TV a tap away. Under 800 KB, and it asks for nothing it does not need.</p>
+    <div class="hero-actions">
+      <a class="btn btn-dark" href="https://github.com/isamyadeep/puretv/releases/latest" target="_blank" rel="noreferrer">
+        <svg class="btn-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/><polyline points="7 10 12 15 17 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/><line x1="12" x2="12" y1="15" y2="3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        Download PureTV
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-stage shell" id="screens">
+    <figure class="hero-shot">
+      <img id="hero-preview-img" src="assets/home.webp" width="1280" height="720"
+           alt="The PureTV home screen: a film still as the wallpaper, the greeting and clock, Wi-Fi and Live TV chips, and the app grid below.">
+      <img id="hero-preview-ghost" class="hero-ghost" alt="" aria-hidden="true"
+           width="1280" height="720" decoding="async">
+      <figcaption id="hero-preview-caption">Main Home</figcaption>
+    </figure>
+
+    <div class="seg" role="tablist" aria-label="Home screen preview">
+      <span class="seg-thumb" aria-hidden="true"></span>
+      <button class="seg-btn is-active" type="button" role="tab" aria-selected="true" data-src="assets/home.webp" data-alt="The PureTV home screen: a film still as the wallpaper, the greeting and clock, Wi-Fi and Live TV chips, and the app grid below." data-caption="Main Home">
+        Main Home
+      </button>
+      <button class="seg-btn" type="button" role="tab" aria-selected="false" data-src="assets/home_3.webp" data-alt="The same home screen with a different film still as the wallpaper and the same app grid." data-caption="Different Show">
+        Different Show
+      </button>
+      <button class="seg-btn" type="button" role="tab" aria-selected="false" data-src="assets/edit_home.webp" data-alt="Home edit mode: the EDIT MODE banner over the app grid, with Netflix focused." data-caption="Edit Mode">
+        Edit Mode
+      </button>
+    </div>
+  </div>
+</section>
+
+<main>
+
+  <!-- The home screen, in three steps -->
+  <section class="section section-cream steps" id="tour">
+    <div class="shell">
+      <header class="sec-head reveal">
+        <h2>Three parts,<br>one quiet home.</h2>
+        <p class="sub steps-sub">A key of your own, a show still for a wallpaper, and a grid you arrange with the remote.</p>
+      </header>
+
+      <div class="steps-grid">
+        <div class="steps-list">
+          <span class="steps-rail" aria-hidden="true"></span>
+          <article class="step is-active" id="keys">
+            <div class="step-inner">
+              <span class="step-num">01</span>
+              <h3>Bring your own TMDB key.</h3>
+              <div class="step-body">
+                <div class="step-body-inner">
+                  <p>No keys ship in the APK. Add your free key to get suggestions in your language.</p>
+                </div>
+              </div>
+              <figure class="step-figure">
+                <img src="assets/tmdb_key.webp" width="1920" height="1080" loading="lazy"
+                     alt="The Wallpaper settings dialog: the TMDB API key row marked Saved, wallpaper languages and titles per language, and Refresh the pool reading 12 cached.">
+              </figure>
+            </div>
+          </article>
+
+          <article class="step" id="wallpaper">
+            <div class="step-inner">
+              <span class="step-num">02</span>
+              <h3>The show is the wallpaper.</h3>
+              <div class="step-body">
+                <div class="step-body-inner">
+                  <p>A still from a popular film or series, with the title and the score. Twelve Indian languages, any mix.</p>
+                </div>
+              </div>
+              <figure class="step-figure">
+                <img src="assets/home_2.webp" width="1280" height="720" loading="lazy"
+                     alt="The home screen with a film still as the wallpaper and the app grid below.">
+              </figure>
+            </div>
+          </article>
+
+          <article class="step" id="edit-mode">
+            <div class="step-inner">
+              <span class="step-num">03</span>
+              <h3>Your grid, arranged with the remote.</h3>
+              <div class="step-body">
+                <div class="step-body-inner">
+                  <p>Long-press a tile and the grid is yours: the arrows move an app, OK hides it, BACK saves.</p>
+                </div>
+              </div>
+              <figure class="step-figure">
+                <img src="assets/edit_home.webp" width="1280" height="720" loading="lazy"
+                     alt="Home edit mode: the EDIT MODE banner reads left-right moves the app, OK hides it, BACK saves, with Netflix focused.">
+              </figure>
+            </div>
+          </article>
+        </div>
+
+        <div class="steps-stage">
+          <div class="steps-frame">
+            <img src="assets/tmdb_key.webp" width="1920" height="1080" loading="lazy"
+                 alt="The Wallpaper settings dialog: the TMDB API key row marked Saved, wallpaper languages and titles per language, and Refresh the pool reading 12 cached.">
+          </div>
+          <div class="steps-frame">
+            <img src="assets/home_2.webp" width="1280" height="720" loading="lazy"
+                 alt="The home screen with a film still as the wallpaper and the app grid below.">
+          </div>
+          <div class="steps-frame">
+            <img src="assets/edit_home.webp" width="1280" height="720" loading="lazy"
+                 alt="Home edit mode: the EDIT MODE banner reads left-right moves the app, OK hides it, BACK saves, with Netflix focused.">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live TV -->
+  <section class="section" id="live">
+    <div class="shell">
+      <div class="panel panel-light">
+        <div class="grain" aria-hidden="true"></div>
+        <div class="clouds" aria-hidden="true">
+          <span class="cloud cloud-1"></span>
+          <span class="cloud cloud-3"></span>
+        </div>
+
+        <div class="sec-head reveal">
+          <h2>Live TV,<br>in your language.</h2>
+          <p class="sec-sub">Channels from iptv-org and Free-TV, or any playlist of your own.</p>
+        </div>
+
+        <div class="carousel-wrap">
+          <div class="carousel" id="live-carousel" tabindex="0" role="region" aria-label="Live TV screens">
+            <figure class="slide shot-plain reveal">
+              <div class="slide-frame">
+                <img src="assets/live_tv.webp" width="1280" height="720" fetchpriority="high" decoding="async"
+                                   alt="Live TV: Back, Source and Languages chips, language and category pills, search, and a grid of channel tiles.">
+              </div>
+              <figcaption>
+                <strong>Channels</strong>
+                A language at a time, with categories and search above the list.
+              </figcaption>
+            </figure>
+
+            <figure class="slide shot-plain reveal">
+              <div class="slide-frame">
+                <img src="assets/live_tv_languages.webp" width="1280" height="720" loading="lazy"
+                                   alt="The Languages dialog: a checklist of languages with Bengali ticked, and Cancel and Save at the bottom.">
+              </div>
+              <figcaption>
+                <strong>Languages</strong>
+                Twenty-four to pick from, and a pill for each one you keep.
+              </figcaption>
+            </figure>
+
+            <figure class="slide shot-plain reveal">
+              <div class="slide-frame">
+                <img src="assets/add_playlist.webp" width="1280" height="720" loading="lazy"
+                                   alt="The Channel source dialog: built-in lists and an Add a playlist URL row.">
+              </div>
+              <figcaption>
+                <strong>Sources</strong>
+                The built-in lists, or a playlist you add by URL.
+              </figcaption>
+            </figure>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Setup -->
+  <section class="section" id="setup">
+    <div class="shell wall-grid wall-grid-setup">
+      <figure class="shotcard shotcard-tinted shotcard-sky reveal">
+        <img src="assets/puretv_setup2alt.webp" width="1920" height="1080" loading="lazy"
+             alt="The PureTV settings menu with Run setup focused, then the rows for Android TV and Usage.">
+      </figure>
+
+      <div>
+        <h2 class="reveal">Make it home,<br>on either TV.</h2>
+        <p class="sub reveal">One step on Android TV, two on a Fire TV Stick.</p>
+        <ul class="wall-list reveal">
+          <li><strong>Android TV or Google TV.</strong> Press HOME, choose PureTV, then Always.</li>
+          <li><strong>Fire TV Stick.</strong> Grant Usage Access, start the home watcher, open PureTV.</li>
+        </ul>
+        <p class="fine reveal">Sideload with a file manager or <code>adb install</code>. On a Fire TV, allow unknown sources first.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download -->
+  <section class="section" id="download">
+    <div class="shell">
+      <div class="panel panel-sky">
+        <div class="grain" aria-hidden="true"></div>
+        <div class="clouds" aria-hidden="true">
+          <span class="cloud cloud-2"></span>
+          <span class="cloud cloud-4"></span>
+        </div>
+        <div class="dl-head">
+          <h2>Get PureTV 2.2.</h2>
+          <p>One APK. Sideload it on the TV, then open it once.</p>
+          <div class="dl-actions">
+            <a class="btn btn-dark" href="https://github.com/isamyadeep/puretv/releases/latest" target="_blank" rel="noreferrer">
+              <svg class="btn-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/><polyline points="7 10 12 15 17 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/><line x1="12" x2="12" y1="15" y2="3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+              Download the APK
+            </a>
+          </div>
+        </div>
+
+        <div class="paper-specs">
+          <dl class="specs">
+            <div><dt>File</dt><dd>PureTV-2.2.apk</dd></div>
+            <div><dt>Version</dt><dd>2.2 · versionCode 18</dd></div>
+            <div><dt>Size</dt><dd>762 KB</dd></div>
+            <div><dt>Runs on</dt><dd>Android 9 or later · tested on Android 9 and Fire OS 7</dd></div>
+            <div><dt>Wallpaper</dt><dd>TMDB, with your own key · 12 languages</dd></div>
+            <div><dt>Live TV</dt><dd>24 languages, or your own playlist · opens in VLC</dd></div>
+          </dl>
+          <ul class="note-list">
+            <li>Live TV plays in VLC, so install it first.</li>
+            <li>Some public IPTV streams go dead over time. That is the playlist, not the app.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+  <!-- Questions -->
+  <section class="section section-cream" id="faq">
+    <div class="shell">
+      <div class="sec-head">
+        <span class="kicker reveal">Questions</span>
+        <h2 class="reveal">The short answers.</h2>
+      </div>
+
+      <div class="faq">
+        <details class="faq-item reveal">
+          <summary>Is it really free?</summary>
+          <p>Yes. No account, no ads, no in-app purchases, no trial. The APK is on GitHub and the source is public.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>Why does it need a TMDB key?</summary>
+          <p>Artwork and scores come from TMDB. A free key takes a minute to make and stays on the TV, since no key ships inside the APK.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>What plays the Live TV streams?</summary>
+          <p>VLC. Install it first, then any channel from iptv-org, Free-TV or your own playlist opens in it.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>Which TVs does it run on?</summary>
+          <p>Android 9 or later on Android TV and Google TV, and Fire OS 7 on a Fire TV Stick. Both are tested.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+<footer class="footer">
+  <div class="shell">
+    <div class="footer-cols">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="PureTV home">
+          <svg class="brand-mark" viewBox="4 4 40 36.88" aria-hidden="true"><path fill="currentColor" fill-rule="nonzero" d="M14 4H34C39.52 4 44 8.48 44 14V34C44 36.66 42.96 39.08 41.26 40.88C39.05 33.43 32.16 28 24 28C15.84 28 8.95 33.43 6.74 40.88C5.04 39.08 4 36.66 4 34V14C4 8.48 8.48 4 14 4Z"/></svg>
+          <span>PureTV</span>
+        </a>
+        <p class="fine">A clean home screen for Android TV.</p>
+      </div>
+      <nav class="footer-col" aria-label="Product">
+        <h3>Product</h3>
+        <a href="#tour">Home screen</a>
+        <a href="#live">Live TV</a>
+        <a href="#setup">Setup</a>
+      </nav>
+      <nav class="footer-col" aria-label="Download">
+        <h3>Download</h3>
+        <a href="https://github.com/isamyadeep/puretv/releases/latest" target="_blank" rel="noreferrer">Latest version</a>
+        <a href="#download">Requirements</a>
+        <a href="#setup">Install notes</a>
+      </nav>
+      <div class="footer-col">
+        <h3>Sources</h3>
+        <p class="fine">Live TV playlists come from iptv-org and Free-TV, or from a URL you add. Artwork and scores come from TMDB, and IMDb scores from OMDb, each with your own key.</p>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p class="fine">PureTV is not affiliated with TMDB, OMDb, iptv-org, Free-TV or any channel listed here. Channel names belong to their owners.</p>
+      <p class="fine">Made by <a href="https://samyadeep.com" target="_blank" rel="noreferrer">Samyadeep</a> · © <span id="year">2026</span> PureTV</p>
+    </div>
+  </div>
+</footer>
+
+<a class="cta-dock btn btn-dark" id="cta-dock" href="https://github.com/isamyadeep/puretv/releases/latest" target="_blank" rel="noreferrer">
+  <svg class="btn-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/><polyline points="7 10 12 15 17 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/><line x1="12" x2="12" y1="15" y2="3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+  Download PureTV
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>

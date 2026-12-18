@@ -1,0 +1,6 @@
+* text=auto eol=lf
+
+*.apk binary
+*.aab binary
+*.ttf binary
+*.webp binary

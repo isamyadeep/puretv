@@ -1,0 +1,14 @@
+{
+ "name": "Shelf",
+ "direction": "One hollow at the base (first cut)",
+ "palette": {
+  "ink": "#006dc8",
+  "paper": "#f7f7f4",
+  "accent": "#0e1016",
+  "neutral": "#7c93a8",
+  "tint": "#dff0ff"
+ },
+ "fonts": [
+  "Bricolage Grotesque"
+ ]
+}

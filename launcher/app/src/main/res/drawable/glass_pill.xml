@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Focused chip: solid white with a dark edge. Unfocused: flat dark chip.
+  The labels and icons are recoloured to match, see HomeActivity.
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFFFF" />
+            <corners android:radius="21dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#E614161C" />
+            <corners android:radius="21dp" />
+        </shape>
+    </item>
+</selector>

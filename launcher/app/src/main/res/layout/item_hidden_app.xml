@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  A hidden app. Same shape as a normal tile so the row lines up with the grid,
+  but greyed out and marked with a crossed-out eye.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:focusable="false"
+    android:orientation="vertical"
+    android:paddingTop="2dp"
+    android:paddingBottom="6dp">
+
+    <FrameLayout
+        android:id="@+id/card"
+        android:layout_width="132dp"
+        android:layout_height="76dp"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/card_bg"
+        android:clipToOutline="true"
+        android:focusable="false">
+
+        <ImageView
+            android:id="@+id/art"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:alpha="0.3"
+            android:contentDescription="@null"
+            android:focusable="false"
+            android:padding="16dp"
+            android:scaleType="fitCenter" />
+
+        <ImageView
+            android:id="@+id/hiddenBadge"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:layout_gravity="top|end"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="4dp"
+            android:background="@drawable/badge_bg"
+            android:contentDescription="@string/action_show_hidden"
+            android:focusable="false"
+            android:padding="5dp"
+            android:src="@drawable/ic_hidden" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:alpha="0.35"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="1"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp"
+        android:textColor="@color/text_primary"
+        android:textSize="15sp" />
+</LinearLayout>

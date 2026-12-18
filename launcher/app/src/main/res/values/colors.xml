@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="scrim_strong">#CC000000</color>
+    <color name="glass_fill">#33FFFFFF</color>
+    <color name="glass_fill_focused">#59FFFFFF</color>
+    <color name="glass_stroke">#40FFFFFF</color>
+    <color name="glass_stroke_focused">#8AFFFFFF</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="text_dim">#80FFFFFF</color>
+    <color name="accent">#FFFFFFFF</color>
+</resources>

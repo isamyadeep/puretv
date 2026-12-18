@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher icon: the shelf mark, ink blue, corner to corner. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="2.4000"
+        android:scaleY="2.4000"
+        android:translateX="-3.6000"
+        android:translateY="0.1440">
+        <path
+            android:fillColor="#FF006DC8"
+            android:fillType="nonZero"
+            android:pathData="M14 4H34C39.52 4 44 8.48 44 14V34C44 36.66 42.96 39.08 41.26 40.88C39.05 33.43 32.16 28 24 28C15.84 28 8.95 33.43 6.74 40.88C5.04 39.08 4 36.66 4 34V14C4 8.48 8.48 4 14 4Z" />
+    </group>
+</vector>
